@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Gamepad outer shield / trophy glow -->
+        <path
+            android:fillColor="#14B8A6"
+            android:pathData="M36,6 L60,18 L60,42 C60,56 48,66 36,70 C24,66 12,56 12,42 L12,18 Z" />
+        <path
+            android:fillColor="#2563EB"
+            android:pathData="M36,10 L56,20 L56,40 C56,52 46,61 36,65 C26,61 16,52 16,40 L16,20 Z" />
+        <!-- Controller / Trophy symbol in center -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M26,28 C23.8,28 22,29.8 22,32 L22,40 C22,43 24,45 27,45 C28.5,45 29.8,44.2 30.5,43 L32,40 L40,40 L41.5,43 C42.2,44.2 43.5,45 45,45 C48,45 50,43 50,40 L50,32 C50,29.8 48.2,28 46,28 Z M29,32 L31,32 L31,34 L33,34 L33,36 L31,36 L31,38 L29,38 L29,36 L27,36 L27,34 L29,34 Z M43.5,33.5 C44.3,33.5 45,34.2 45,35 C45,35.8 44.3,36.5 43.5,36.5 C42.7,36.5 42,35.8 42,35 C42,34.2 42.7,33.5 43.5,33.5 Z M46.5,36.5 C47.3,36.5 48,37.2 48,38 C48,38.8 47.3,39.5 46.5,39.5 C45.7,39.5 45,38.8 45,38 C45,37.2 45.7,36.5 46.5,36.5 Z" />
+    </group>
+</vector>
